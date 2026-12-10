@@ -38,20 +38,20 @@ const Expertise: React.FC = () => {
         }}
       />
       <div className="max-w-7xl mx-auto relative z-10">
-        <div className="mb-24 md:mb-32 grid grid-cols-1 lg:grid-cols-12 gap-12">
-          <div className="lg:col-span-8">
+        <div className="mb-20 md:mb-28 flex flex-col items-center text-center">
+          <div className="max-w-4xl">
             <p className="text-[10px] uppercase tracking-[0.5em] font-black text-[#7A756F] mb-4">O que entregamos</p>
             <h2 className="text-5xl md:text-7xl lg:text-8xl font-condensed uppercase tracking-tighter leading-[0.82]">
               O que você vai receber com nosso trabalho
             </h2>
-            <div className="h-[2px] w-20 bg-gradient-to-r from-[#DEDACF] to-transparent mt-6" />
+            <div className="h-[2px] w-20 bg-[#DEDACF]/40 mt-6 mx-auto" />
           </div>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        <div className="flex flex-wrap justify-center gap-3">
           {deliverables.map((item, index) => (
             <div
               key={index}
-              className="group p-10 md:p-14 flex flex-col gap-10 hover:bg-[#DEDACF] hover:text-[#000000] transition-all duration-700 cursor-default bg-[#201F1B]"
+              className="group w-full sm:w-[calc(50%-6px)] lg:w-[calc(33.333%-8px)] p-10 md:p-14 flex flex-col gap-10 hover:bg-[#DEDACF] hover:text-[#000000] transition-all duration-700 cursor-default bg-[#201F1B]"
             >
               <div className="flex items-center gap-5">
                 <span className="text-[10px] font-mono text-[#DEDACF]/20 group-hover:text-[#000000]/30 transition-colors">[{item.id}]</span>

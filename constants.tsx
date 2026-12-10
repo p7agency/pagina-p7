@@ -26,10 +26,17 @@ export const SERVICES: ServiceItem[] = [
     description: 'Uma assessoria completa onde entramos em todos os pilares do seu projeto para construir crescimento de verdade. Trabalhamos no branding, posicionamento, conteúdo, produtos, ofertas e funil de vendas de forma integrada. Um plano organizado para o crescimento do seu projeto no ambiente digital.',
     highlight: false
   },
+  {
+    id: '4',
+    title: 'IDEN7IDADE',
+    code: '03',
+    description: 'Mergulhar na identidade da sua marca para construir um branding completo, onde você constrói valor com aquilo que aparece e é lembrado pelo seu público. Compõe identidade visual e reunião estratégica com a equipe P7.',
+    highlight: false
+  },
   { 
     id: '3', 
     title: 'P7 CLUB', 
-    code: '03', 
+    code: '04', 
     description: 'O Level 7 é o topo — e o P7 Club é onde ele acontece. São 12 meses de acompanhamento próximo, mentoria em grupo, IA aplicada nos processos e uma comunidade de pessoas que jogam no mais alto nível, construindo negócios com clareza estratégica, gestão e excelência real.',
     highlight: true
   }

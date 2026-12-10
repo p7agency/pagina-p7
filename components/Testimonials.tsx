@@ -13,6 +13,11 @@ const videos = [
     role: 'Sócia da Entre Movimentos. Mentora de marcas, +30 anos no mercado do luxo.',
   },
   {
+    id: 'XpKsuUkaIQA',
+    name: 'Rauan Pablo',
+    role: 'Empresário e mentor em vendas, responsável por mais de 5 milhões em vendas diretas.',
+  },
+  {
     id: 'WcE1RhD55Bc',
     name: 'Rolê com Rapha',
     role: 'Comunidade capixaba de entretenimento e conexão.',

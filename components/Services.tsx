@@ -50,6 +50,7 @@ const Services: React.FC = () => {
   const mentoria = SERVICES.find(s => s.isMentoria);
   const mov7 = SERVICES.find(s => s.title === 'MOV7');
   const p7club = SERVICES.find(s => s.title === 'P7 CLUB');
+  const identidade = SERVICES.find(s => s.title === 'IDEN7IDADE');
 
   return (
     <section id="produtos" className="py-20 md:py-28 px-6 md:px-16 border-b border-[#DEDACF]/10 bg-[#000000] overflow-hidden">
@@ -134,6 +135,24 @@ const Services: React.FC = () => {
             title={mov7.title}
             description={mov7.description}
             tag="Assessoria completa"
+            cta={
+              <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer"
+                className="group/btn inline-flex items-center gap-5 border border-[#DEDACF]/20 px-6 py-3 text-[10px] font-black uppercase tracking-[0.35em] text-[#DEDACF] hover:bg-[#DEDACF] hover:text-[#000000] hover:border-[#DEDACF] transition-all duration-500 rounded-full whitespace-nowrap">
+                Falar no WhatsApp
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" className="group-hover/btn:translate-x-1 transition-transform">
+                  <path d="M7 17L17 7M17 7H7M17 7V17" />
+                </svg>
+              </a>
+            }
+          />
+        )}
+
+        {identidade && (
+          <ProductCard
+            code={identidade.code}
+            title={identidade.title}
+            description={identidade.description}
+            tag="Branding completo"
             cta={
               <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer"
                 className="group/btn inline-flex items-center gap-5 border border-[#DEDACF]/20 px-6 py-3 text-[10px] font-black uppercase tracking-[0.35em] text-[#DEDACF] hover:bg-[#DEDACF] hover:text-[#000000] hover:border-[#DEDACF] transition-all duration-500 rounded-full whitespace-nowrap">
