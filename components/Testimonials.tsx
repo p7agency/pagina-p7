@@ -18,9 +18,9 @@ const videos = [
     role: 'Empresário e mentor em vendas, responsável por mais de 5 milhões em vendas diretas.',
   },
   {
-    id: 'WcE1RhD55Bc',
-    name: 'Rolê com Rapha',
-    role: 'Comunidade capixaba de entretenimento e conexão.',
+    id: 'asngId4xnKo',
+    name: 'Mariane Junqueira',
+    role: 'Sócia da Entre Movimentos. Mentora de marcas, ex-diretora Fendi por 13 anos.',
   },
   {
     id: 'v_J0idBL_jo',
@@ -28,9 +28,9 @@ const videos = [
     role: 'Personal trainer em Itaperuna. Participou da Mentoria P7 Club.',
   },
   {
-    id: 'asngId4xnKo',
-    name: 'Mariane Junqueira',
-    role: 'Sócia da Entre Movimentos. Mentora de marcas, ex-diretora Fendi por 13 anos.',
+    id: 'WcE1RhD55Bc',
+    name: 'Rolê com Rapha',
+    role: 'Comunidade capixaba de entretenimento e conexão.',
   },
 ];
 
